@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.wx">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/icon"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WX">
+        <activity
+            android:name=".denglu2"
+            android:exported="true" />
+        <activity
+            android:name=".denglu1"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".zhuce"
+            android:exported="true" />
+        <activity
+            android:name=".weixintuanduiTop"
+            android:exported="true" />
+        <activity
+            android:name=".wenjianchuanshuzhushouTop"
+            android:exported="true" />
+        <activity
+            android:name=".laochitongzhiTop"
+            android:exported="true" />
+        <activity
+            android:name=".Bottom"
+            android:exported="true" />
+        <activity
+            android:name=".dawangTop"
+            android:exported="true" />
+        <activity
+            android:name=".zhuangtai"
+            android:exported="true" />
+        <activity
+            android:name=".gerenxinxi"
+            android:exported="true" />
+        <activity
+            android:name=".shezhi"
+            android:exported="true" />
+        <activity
+            android:name=".biaoqing"
+            android:exported="true" />
+        <activity
+            android:name=".shoucang"
+            android:exported="true" />
+        <activity
+            android:name=".fuwu"
+            android:exported="true" />
+        <activity
+            android:name=".gongzhonghao"
+            android:exported="true" />
+        <activity
+            android:name=".biaoqian"
+            android:exported="true" />
+        <activity
+            android:name=".xindepengyou"
+            android:exported="true" />
+        <activity
+            android:name=".weixintuandui"
+            android:exported="true" />
+        <activity
+            android:name=".wenjainchuanshuzhushou"
+            android:exported="true" />
+        <activity
+            android:name=".laochitongzhi"
+            android:exported="true" />
+        <activity
+            android:name=".dawang"
+            android:exported="true" />
+        <activity
+            android:name=".kanyikan"
+            android:exported="true" />
+        <activity
+            android:name=".xiaochengxu"
+            android:exported="true" />
+        <activity
+            android:name=".souyisou"
+            android:exported="true" />
+        <activity
+            android:name=".yaoyiyao"
+            android:exported="true" />
+        <activity
+            android:name=".shipinhao"
+            android:exported="true" />
+        <activity
+            android:name=".pengyouquan"
+            android:exported="true" />
+        <activity
+            android:name=".saoyisao"
+            android:exported="true" />
+        <activity
+            android:name=".shoufukuan"
+            android:exported="true" />
+        <activity
+            android:name=".tianjiapengyou"
+            android:exported="true" />
+        <activity
+            android:name=".qunliao"
+            android:exported="true" />
+        <activity
+            android:name=".denglu"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

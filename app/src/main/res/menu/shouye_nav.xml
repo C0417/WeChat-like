@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/wx"
+    android:title="微信"
+    android:icon="@drawable/message"
+    />
+    <item
+        android:id="@+id/txl"
+        android:title="通讯录"
+        android:icon="@drawable/contact"
+        />
+    <item
+        android:id="@+id/fx"
+        android:title="发现"
+        android:icon="@drawable/find"
+        />
+    <item
+        android:id="@+id/w"
+        android:title="我"
+        android:icon="@drawable/mine"
+        />
+</menu>

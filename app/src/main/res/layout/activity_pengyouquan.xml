@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".pengyouquan">
+
+    <RelativeLayout
+        android:id="@+id/pengyouquanjiemian"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/relativeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="match_parent"
+                android:layout_height="254dp"
+                android:background="@drawable/beijing2"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/tv_weichat_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="180dp"
+                android:layout_marginTop="215dp"
+                android:text="跑不动的李子"
+                android:textColor="@color/white2"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/iv_head_001"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginLeft="300dp"
+                android:layout_marginTop="190dp"
+                android:background="@drawable/touxiang"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/iv_camera"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="360dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/camera38"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/frendfanhui"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/left38"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/iv_head_002"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginLeft="30dp"
+                android:layout_marginTop="350dp"
+                android:background="@drawable/touxiang"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/tv_weichat_name01"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="350dp"
+                android:text="跑不动的李子"
+                android:textColor="@color/purple_500"
+                android:textSize="24dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_weichat_name02"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="390dp"
+                android:text="学业无所成，终身不入京"
+                android:textColor="@color/black"
+                android:textSize="21dp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/iv_head_003"
+                android:layout_width="250dp"
+                android:layout_height="150dp"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="435dp"
+                android:background="@drawable/baozhi"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/time1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="590dp"
+                android:text="2021年9月19日 22:29"
+                android:textColor="@color/black"
+                android:textSize="18dp" />
+
+            <ImageView
+                android:id="@+id/iv_extend_001"
+                android:layout_width="40dp"
+                android:layout_height="25dp"
+                android:layout_marginLeft="350dp"
+                android:layout_marginTop="590dp"
+                android:background="#90DFDCDC"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/tv_weichat_extend01"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="360dp"
+                android:layout_marginTop="553dp"
+                android:text="."
+                android:textColor="@color/black"
+                android:textSize="50dp" />
+
+            <TextView
+                android:id="@+id/tv_weichat_extend02"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="373dp"
+                android:layout_marginTop="553dp"
+                android:text="."
+                android:textColor="@color/black"
+                android:textSize="50dp" />
+
+            <ImageView
+                android:id="@+id/iv_head_005"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginLeft="30dp"
+                android:layout_marginTop="640dp"
+                android:background="@drawable/touxiang"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/tv_weichat_name04"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="640dp"
+                android:text="跑不动的李子"
+                android:textColor="@color/purple_500"
+                android:textSize="24dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_weichat_name05"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="680dp"
+                android:text="计算机狗都不学"
+                android:textColor="@color/black"
+                android:textSize="21dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/time2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="120dp"
+                android:layout_marginTop="715dp"
+                android:text="1分钟前"
+                android:textColor="@color/black"
+                android:textSize="18dp" />
+
+            <ImageView
+                android:id="@+id/two"
+                android:layout_width="40dp"
+                android:layout_height="25dp"
+                android:layout_marginLeft="350dp"
+                android:layout_marginTop="715dp"
+                android:background="#90DFDCDC"
+                android:scaleType="fitXY" />
+
+            <TextView
+                android:id="@+id/tv_weichat_extend03"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="360dp"
+                android:layout_marginTop="680dp"
+                android:text="."
+                android:textColor="@color/black"
+                android:textSize="50dp" />
+
+            <TextView
+                android:id="@+id/tv_weichat_extend04"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="373dp"
+                android:layout_marginTop="680dp"
+                android:text="."
+                android:textColor="@color/black"
+                android:textSize="50dp" />
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/iv_extend_002"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="625dp"
+            android:background="#90DFDCDC"
+            android:scaleType="fitXY" />
+    </RelativeLayout>
+</ScrollView>

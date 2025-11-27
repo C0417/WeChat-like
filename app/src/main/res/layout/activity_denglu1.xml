@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:context=".denglu">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="614dp"
+        android:background="@drawable/denglubeijing">
+        <Button
+            android:id="@+id/denglu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="525dp"
+            android:backgroundTint="#29a730"
+            android:text="登录"
+            android:textSize="20sp"/>
+
+        <Button
+            android:id="@+id/zhuce"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="250dp"
+            android:layout_marginTop="525dp"
+            android:backgroundTint="@color/white2"
+            android:text="注册"
+            android:textColor="#29a730"
+            android:textSize="20sp"
+            />
+    </FrameLayout>
+</LinearLayout>

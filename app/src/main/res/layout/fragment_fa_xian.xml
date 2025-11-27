@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".FaXianFragment"
+    android:background="@color/huise">
+
+
+    <LinearLayout
+        android:id="@+id/pengyouquan"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        >
+
+
+        <ImageView
+            android:id="@+id/pengyouqun1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentEnd="true"
+            android:src="@drawable/wechat_moment" />
+
+        <TextView
+            android:id="@+id/pengyouquan2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:textColor="@color/black"
+            android:text="朋友圈"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/pengyouquan3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/shipinhao"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/shipinhao1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/video" />
+
+        <TextView
+            android:id="@+id/shipinhao2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:textColor="@color/black"
+            android:text="视频号"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/shipinhao3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/saoyisao"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/saoyisao1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/scan" />
+
+        <TextView
+            android:id="@+id/saoyisao2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:text="扫一扫"
+            android:textColor="@color/black"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/saoyisao3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/yaoyiyao"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/yaoyiyao1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/shake" />
+
+        <TextView
+            android:id="@+id/yaoyiyao2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:text="摇一摇"
+            android:textColor="@color/black"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/yaoyiyao3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/kanyikan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/kanyikan1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/view" />
+
+        <TextView
+            android:id="@+id/kanyikan2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:text="看一看"
+            android:textColor="@color/black"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/kanyikan3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/souyisou"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/souyisou1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/searchs" />
+
+        <TextView
+            android:id="@+id/souyisou2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:textSize="20dp"
+            android:gravity="center_vertical|left"
+            android:layout_marginRight="10dp"
+            android:text="搜一搜"
+            android:textColor="@color/black"/>
+
+        <ImageView
+            android:id="@+id/souyisou3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/xiaochengxu"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+
+        <ImageView
+            android:id="@+id/xiaochengxu1"
+            android:layout_width="80dp"
+            android:layout_height="37dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/miniprogram" />
+
+        <TextView
+            android:id="@+id/xiaochengxu2"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center_vertical|left"
+            android:text="小程序"
+            android:textColor="@color/black"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/xiaochengxu3"
+            android:layout_width="189dp"
+            android:layout_height="37dp"
+            android:layout_weight="1"
+            android:src="@drawable/next" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_biaoqian.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_biaoqing.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_bottom.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_dawang.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_denglu.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_denglu1.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_denglu2.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_fuwu.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_gerenxinxi.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_gongzhonghao.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_kanyikan.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_laochitongzhi.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_laochitongzhi_top.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_main.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_pengyouquan.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_qunliao.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_saoyisao.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_shipinhao.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_shoucang.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_shoufukuan.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_souyisou.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_tianjiapengyou.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_top.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_weixintuandui.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_weixintuandui_top.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_wenjainchuanshuzhushou.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_wenjianchuanshuzhushou_top.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_xiaochengxu.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_xindepengyou.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_yaoyiyao.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_zhuangtai.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/activity_zhuce.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/fragment_fa_xian.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/fragment_wei_xin.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/layout/fragment_wo.xml" value="0.27853260869565216" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/menu/function.xml" value="0.38333333333333336" />
+        <entry key="..\:/Learn/android/weixin/app/src/main/res/menu/shouye_nav.xml" value="0.38333333333333336" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

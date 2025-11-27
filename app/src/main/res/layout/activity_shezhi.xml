@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/huise"
+    tools:context=".shezhi">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv1"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="账号与安全"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig1"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv2"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="青少年模式"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig2"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp"
+            android:background="@color/white"
+            >
+
+            <TextView
+                android:id="@+id/tv3"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="关怀模式"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig3"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv4"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="消息通知"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig4"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv5"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="设备"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig5"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv6"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="通用"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig6"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/onekdf"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="隐私"
+                android:textSize="15sp"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="15dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv7"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="朋友权限"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig7"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv8"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="个人信息与权限"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig8"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv9"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="个人信息收集清单"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig9"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv10"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="第三方信息共享清单"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig10"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv11"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="插件"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig11"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv12"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="帮助与反馈"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig12"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv13"
+                android:layout_width="330dp"
+                android:layout_height="match_parent"
+                android:text="关于微信"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:gravity="center_vertical|left"
+                android:layout_marginLeft="10dp"/>
+
+            <ImageView
+                android:id="@+id/ig13"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                app:srcCompat="@drawable/next"
+                android:layout_gravity="center_vertical"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/qiehuanzhanghao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="@color/white"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                android:text="切换账号" />
+
+            <Button
+                android:id="@+id/tuichu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                android:text="退出登录" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</ScrollView>

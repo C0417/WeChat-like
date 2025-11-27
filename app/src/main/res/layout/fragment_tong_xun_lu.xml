@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".TongXunLuFragment"
+    android:background="@color/huise">
+
+
+    <LinearLayout
+        android:id="@+id/xdpy"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/xdpy1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:background="@color/xindepengyou"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10dp"
+
+            android:src="@drawable/addnew" />
+
+        <TextView
+            android:id="@+id/xdpy2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="新的朋友"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/qunliao"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/qunliao1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:background="@color/qunliao"
+            android:src="@drawable/group" />
+
+        <TextView
+            android:id="@+id/qunliao2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="群聊"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/biaoqian"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/biaoqian1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:background="@color/blue"
+            android:src="@drawable/label" />
+
+        <TextView
+            android:id="@+id/biaoqian2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="标签"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/gongzhonghao"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/gongzhonghao1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:background="@color/blue"
+            android:src="@drawable/addnew" />
+
+        <TextView
+            android:id="@+id/gongzhonghao2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="公众号"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:orientation="vertical"
+        >
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="D"
+            android:textSize="15dp"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/dawang"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/dawang1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/mom" />
+
+        <TextView
+            android:id="@+id/dawang2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="大王"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15dp"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            android:text="L" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/laochitongzhi"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/laochirongzhi1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/father" />
+
+        <TextView
+            android:id="@+id/laochirongzhi2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="老迟同志"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="W"
+            android:textSize="15dp"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/wxcszs"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/wjcszs1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/file" />
+
+        <TextView
+            android:id="@+id/wjcszs2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="文件传输助手"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/wxtd"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:orientation="horizontal"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/wxtd1"
+            android:layout_width="50dp"
+            android:layout_marginRight="10dp"
+            android:layout_height="47dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/icon" />
+
+        <TextView
+            android:id="@+id/wxtd2"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:text="微信团队"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+</LinearLayout>
